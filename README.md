@@ -1,4 +1,6 @@
 # Mobile-Team-
+
+```text
 EcoVision_Mobile/
 ├── assets/
 │   ├── images/               # Logos, illustrations, and background images used across screens
@@ -32,7 +34,8 @@ EcoVision_Mobile/
 
 
 
-    How Everything Wires Together
+
+How Everything Wires Together
 Startup & Dependency Wiring (main.dart):
 
 main.dart creates and provides shared core services (ApiClient, LocalStorage, AuthInterceptor) and feature services (AuthService, CarbonService), then exposes AuthProvider/AuthBloc and CarbonProvider/CarbonBloc to the widget tree.
